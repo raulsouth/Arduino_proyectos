@@ -40,11 +40,11 @@ void setup() {
   // Hacer un movimiento muy corto hacia adelante y hacia atras con motor A
   velA = 75;
   adelante();
-  delay(100);
+  delay(1000);
   detenerA();
   delay(500);
   atras();
-  delay(100);
+  delay(1000);
   detenerA();
   delay(1000);
 
@@ -99,12 +99,12 @@ void loop() {
       // El centro del joystick está cerca de 2048
       // Control del motor B con el eje x
       if (x1 > 2200) {
-        velB = map(x1, 2200, 4095, 0, 50);
+        velB = map(x1, 2200, 4095, 0, 100); // x1, 220, 4095, vel 0, vel mayor a 0 (max es 255)
         derecha();
         delay(200);
         detenerB();
       } else if (x1 < 1800) {
-        velB = map(x1, 1800, 0, 0, 50);
+        velB = map(x1, 1800, 0, 0, 100); // x1, 220, 4095, vel 0, vel mayor a 0 (max es 255)
         izquierda();
         delay(200);
         detenerB();
@@ -114,10 +114,10 @@ void loop() {
 
       // Control del motor A con el eje y
       if (y1 > 2200) {
-        velA = map(y1, 2200, 4095, 0, 50);
+        velA = map(y1, 2200, 4095, 0, 100); // y1, 220, 4095, vel 0, vel mayor a 0 (max es 255)
         adelante();
       } else if (y1 < 1800) {
-        velA = map(y1, 1800, 0, 0, 50);
+        velA = map(y1, 1800, 0, 0, 100); // // y1, 220, 4095, vel 0, vel mayor a 0 (max es 255)
         atras();
       } else if (1800 < y1 < 2200) {
         detenerA();

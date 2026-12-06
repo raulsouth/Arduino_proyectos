@@ -21,9 +21,9 @@ const int PIN_Y1 = 35; // Joystick 1 - Eje Y
 //const int PIN_Y2 = 33; // Joystick 2 - Eje Y
 
 // Dirección MAC del HC-05 / HC-06
-uint8_t address[6] = {0x00, 0x22, 0x12, 0x01, 0x20, 0x3D}; // La dirección MAC es 0022:12:01203D
+uint8_t address[6] = {0x58, 0x56, 0x00, 0x00, 0x40, 0x44};//{0x00, 0x22, 0x12, 0x01, 0x20, 0x3D}; // La dirección MAC es 0022:12:01203D
 //String name = "CLASE"; // Nombre del modulo HC-05
-const char *pin = "numero"; // Pin de emparejamiento del HC-05
+const char *pin = "1234";//"numero"; // Pin de emparejamiento del HC-05
 
 unsigned long ultimoEnvio = 0;
 const int intervaloEnvio = 50; // Envía datos cada 50ms (20veces por segundo)
@@ -71,11 +71,6 @@ void setup() {
   delay(500);
 
   
-
- 
-
-
-
 }
 
 void loop() {
